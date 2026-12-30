@@ -39,10 +39,9 @@ I'm currently studying Kubernetes in depth.
 **Languages & data**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-## Projects
+## Final degree project
 
-- **ARQAP**: my final degree project, built by a team of four. An application to digitize and track archaeological pieces, in production at the La Plata Museum of Natural Sciences.
-- **[TusKioscos](https://github.com/JuaniLezcano/tuskioscos)**: a web app for owners of several kiosks to manage their stores, cash closings and metrics.
+**[ARQAP](https://github.com/ARQAP)**: built by a team of four. An application to digitize and track archaeological pieces, in production at the La Plata Museum of Natural Sciences.
 
 ## Contact
 
